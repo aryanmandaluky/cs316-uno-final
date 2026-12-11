@@ -1,0 +1,15 @@
+{
+  "alma319": {
+    "salt": "3e774ce9674e3037bad53b40304d0510",
+    "password": "b9c75c76a6d01946ab11b47fda9f7ec89e96f66cd4c6a18d6fe85e9fd46390933f50cc1526dc6ce8843d7c59623a634774fce4bb81da5ee4643a49c77b406bc6",
+    "wins": 0,
+    "losses": 0,
+    "coins": 0,
+    "back": "blue",
+    "starter": "blue",
+    "theme": "classic",
+    "owned": [
+      "blue"
+    ]
+  }
+}
